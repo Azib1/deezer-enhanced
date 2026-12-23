@@ -3,6 +3,9 @@ Deezer Enhanced v3
 
 Deezer pour Windows, avec une interface en verre et des thèmes complets.
 
+.. image:: captures/vice-city.webp
+   :alt: Accueil avec le thème Vice City
+
 **Installer**
 
 1. `Télécharger l'installateur <https://github.com/Azib1/deezer-enhanced/releases/latest/download/Deezer-Enhanced-Setup.exe>`_
@@ -12,6 +15,46 @@ Deezer pour Windows, avec une interface en verre et des thèmes complets.
 Windows peut afficher « Windows a protégé votre ordinateur », car l'installateur
 n'est pas signé. Cliquer sur « Informations complémentaires », puis « Exécuter
 quand même ».
+
+Aperçu
+------
+
+.. list-table::
+   :header-rows: 1
+
+   * - Verre neutre
+     - Verre teinté
+   * - .. image:: captures/verre-neutre.webp
+          :alt: Accueil avec le thème Verre neutre
+     - .. image:: captures/verre-teinte.webp
+          :alt: Accueil avec le thème Verre teinté
+
+.. list-table::
+   :header-rows: 1
+
+   * - Forêt de minuit
+     - Réglages
+   * - .. image:: captures/foret-de-minuit.webp
+          :alt: Accueil avec le thème Forêt de minuit
+     - .. image:: captures/reglages.webp
+          :alt: Panneau de réglages, choix du thème
+
+L'écran Flow, qui change avec le thème :
+
+.. list-table::
+   :header-rows: 1
+
+   * - Vice City
+     - Verre teinté
+     - Forêt de minuit
+   * - .. image:: captures/flow-vice-city.webp
+          :alt: Écran Flow avec le thème Vice City
+     - .. image:: captures/flow-verre-teinte.webp
+          :alt: Écran Flow avec le thème Verre teinté
+     - .. image:: captures/flow-foret-de-minuit.webp
+          :alt: Écran Flow avec le thème Forêt de minuit
+
+Titres, artistes et pochettes des captures sont fictifs.
 
 Ce qu'il y a dedans
 -------------------
