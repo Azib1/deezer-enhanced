@@ -1,0 +1,13 @@
+{
+  "name": "deezer-enhanced-web",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --format=iife --minify --charset=utf8 --loader:.jpg=dataurl --outfile=dist/inject.js",
+    "check": "tsc --noEmit -p ."
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.2"
+  }
+}
